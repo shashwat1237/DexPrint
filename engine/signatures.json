@@ -1,0 +1,861 @@
+[
+  {
+    "slug": "firebase-core",
+    "name": "Firebase Core / Analytics",
+    "category": "Analytics",
+    "package_prefixes": [
+      "Lcom/google/firebase/FirebaseApp;",
+      "Lcom/google/firebase/analytics/",
+      "Lcom/google/android/gms/measurement/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "com.google.firebase.components.ComponentDiscoveryService",
+      "com.google.firebase.provider.FirebaseInitProvider",
+      "com.google.android.gms.measurement.AppMeasurementReceiver",
+      "com.google.android.gms.measurement.AppMeasurementService",
+      "com.google.android.gms.measurement.AppMeasurementJobService",
+      "firebaseinitprovider"
+    ],
+    "resilient_strings": [
+      "https://app-measurement.com/a",
+      "https://firebaseinstallations.googleapis.com",
+      "https://firebaseremoteconfig.googleapis.com",
+      "FirebaseApp initialization unsuccessful",
+      "Default FirebaseApp failed to initialize",
+      "com.google.firebase.firebaseinitprovider",
+      "google_app_id",
+      "firebase_analytics_collection_enabled",
+      "x-goog-firebase-installations-auth",
+      "FA-SVC"
+    ]
+  },
+  {
+    "slug": "firebase-crashlytics",
+    "name": "Firebase Crashlytics",
+    "category": "Crash Reporting",
+    "package_prefixes": [
+      "Lcom/google/firebase/crashlytics/"
+    ],
+    "native_libs": {
+      "filenames": [
+        "libcrashlytics.so",
+        "libcrashlytics-common.so",
+        "libcrashlytics-handler.so"
+      ],
+      "symbols": [
+        "crashlytics_",
+        "Java_com_google_firebase_crashlytics"
+      ]
+    },
+    "manifest_components": [
+      "com.google.firebase.crashlytics.CrashlyticsRegistrar"
+    ],
+    "resilient_strings": [
+      "https://firebase-settings.crashlytics.com",
+      "https://reports.crashlytics.com",
+      "com.crashlytics.android.build_id",
+      "com.google.firebase.crashlytics.mapping_file_id",
+      "CrashlyticsReport",
+      "X-CRASHLYTICS-API-CLIENT-TYPE",
+      "X-CRASHLYTICS-GOOGLE-APP-ID",
+      "Initializing Firebase Crashlytics",
+      "com.crashlytics.CollectReports",
+      "FirebaseCrashlytics"
+    ]
+  },
+  {
+    "slug": "google-admob",
+    "name": "Google AdMob",
+    "category": "Ads",
+    "package_prefixes": [
+      "Lcom/google/android/gms/ads/",
+      "Lcom/google/android/gms/internal/ads/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "com.google.android.gms.ads.AdActivity",
+      "com.google.android.gms.ads.AdService",
+      "com.google.android.gms.ads.MobileAdsInitProvider",
+      "com.google.android.gms.ads.APPLICATION_ID",
+      "mobileadsinitprovider"
+    ],
+    "resilient_strings": [
+      "https://googleads.g.doubleclick.net",
+      "https://csi.gstatic.com/csi",
+      "https://pagead2.googlesyndication.com",
+      "com.google.android.gms.ads.APPLICATION_ID",
+      "com.google.android.gms.ads.flag.",
+      "AdMob",
+      "gads:adaptive_banner",
+      "afma-sdk-a-v",
+      "MobileAdsInitProvider",
+      "Google Mobile Ads SDK"
+    ]
+  },
+  {
+    "slug": "sentry",
+    "name": "Sentry",
+    "category": "Crash Reporting",
+    "package_prefixes": [
+      "Lio/sentry/"
+    ],
+    "native_libs": {
+      "filenames": [
+        "libsentry.so",
+        "libsentry-android.so"
+      ],
+      "symbols": [
+        "sentry_init",
+        "sentry_capture_event",
+        "Java_io_sentry_android_ndk"
+      ]
+    },
+    "manifest_components": [
+      "io.sentry.android.core.SentryInitProvider",
+      "io.sentry.android.core.SentryPerformanceProvider",
+      "io.sentry.dsn"
+    ],
+    "resilient_strings": [
+      "io.sentry.dsn",
+      "sentry.java.android",
+      "X-Sentry-Auth",
+      "sentry_version=7",
+      "sentry_client=sentry.java.android",
+      "SentryInitProvider",
+      "SentryAndroid",
+      "https://sentry.io/api/",
+      "sentry-trace",
+      "io.sentry.breadcrumbs"
+    ]
+  },
+  {
+    "slug": "stripe",
+    "name": "Stripe Android",
+    "category": "Payments",
+    "package_prefixes": [
+      "Lcom/stripe/android/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "com.stripe.android.view.AddPaymentMethodActivity",
+      "com.stripe.android.payments.StripeBrowserLauncherActivity",
+      "com.stripe.android.paymentsheet.PaymentSheetActivity"
+    ],
+    "resilient_strings": [
+      "https://api.stripe.com/v1",
+      "https://r.stripe.com/0",
+      "https://q.stripe.com",
+      "X-Stripe-User-Agent",
+      "Stripe/v1 AndroidBindings",
+      "com.stripe.android.payments",
+      "stripe_publishable_key",
+      "ephemeral_key",
+      "payment_intent",
+      "3ds2_fingerprint"
+    ]
+  },
+  {
+    "slug": "okhttp",
+    "name": "OkHttp",
+    "category": "Networking",
+    "package_prefixes": [
+      "Lokhttp3/",
+      "Lcom/squareup/okhttp3/",
+      "Lcom/squareup/okhttp/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [],
+    "resilient_strings": [
+      "okhttp/4.",
+      "okhttp/3.",
+      "okhttp/5.",
+      "OkHttp ConnectionPool",
+      "OkHttp WebSocket",
+      "OkHttp Dispatcher",
+      "OkHttpClient",
+      "OkHttp-Selected-Protocol",
+      "OkHttp-Sent-Millis",
+      "OkHttp-Received-Millis",
+      "http/1.1",
+      "Expected leading [0-9a-fA-F] character",
+      "PROTOCOL_ERROR"
+    ]
+  },
+  {
+    "slug": "retrofit",
+    "name": "Retrofit",
+    "category": "Networking",
+    "package_prefixes": [
+      "Lretrofit2/",
+      "Lretrofit/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [],
+    "resilient_strings": [
+      "Unable to create converter for ",
+      "Unable to create call adapter for ",
+      "Service methods cannot return void.",
+      "HTTP method annotation is required (e.g., @GET, @POST, etc.).",
+      "Only one HTTP method is allowed. Found: ",
+      "Response must include generic type (e.g., Response<String>)",
+      "retrofit2.Invocation",
+      "retrofit2.Platform",
+      "@Url parameter is null.",
+      "A @Url parameter must not come after a @Query"
+    ]
+  },
+  {
+    "slug": "react-native",
+    "name": "React Native",
+    "category": "Framework",
+    "package_prefixes": [
+      "Lcom/facebook/react/"
+    ],
+    "native_libs": {
+      "filenames": [
+        "libreactnativejni.so",
+        "libreactnative.so",
+        "libhermes.so",
+        "libjsc.so",
+        "libjscexecutor.so",
+        "libturbomodulejsijni.so"
+      ],
+      "symbols": [
+        "Java_com_facebook_react",
+        "hermes_",
+        "react::JSIExecutor"
+      ]
+    },
+    "manifest_components": [
+      "com.facebook.react.devsupport.DevSettingsActivity"
+    ],
+    "resilient_strings": [
+      "ReactNativeJS",
+      "CatalystInstanceImpl",
+      "__fbBatchedBridge",
+      "index.android.bundle",
+      "com.facebook.react.modules",
+      "NativeModuleRegistry",
+      "ReactInstanceManager",
+      "UIManagerModule",
+      "TurboModuleManager",
+      "HermesRuntime"
+    ]
+  },
+  {
+    "slug": "flutter",
+    "name": "Flutter",
+    "category": "Framework",
+    "package_prefixes": [
+      "Lio/flutter/"
+    ],
+    "native_libs": {
+      "filenames": [
+        "libflutter.so",
+        "libapp.so"
+      ],
+      "symbols": [
+        "FlutterMain",
+        "Dart_Initialize",
+        "io_flutter_embedding"
+      ]
+    },
+    "manifest_components": [
+      "io.flutter.embedding.android.FlutterActivity",
+      "io.flutter.embedding.android.FlutterFragmentActivity",
+      "io.flutter.embedding.engine.plugins.shim.ShimPluginRegistry",
+      "io.flutter.embedding.android.SplashScreenDrawable"
+    ],
+    "resilient_strings": [
+      "io.flutter.embedding.android",
+      "flutter_assets",
+      "libflutter.so",
+      "FlutterJNI",
+      "flutter/platform",
+      "flutter/navigation",
+      "flutter/lifecycle",
+      "flutter/keyevent",
+      "DartExecutor",
+      "FlutterEngine"
+    ]
+  },
+  {
+    "slug": "unity",
+    "name": "Unity",
+    "category": "Framework",
+    "package_prefixes": [
+      "Lcom/unity3d/player/"
+    ],
+    "native_libs": {
+      "filenames": [
+        "libunity.so",
+        "libil2cpp.so",
+        "libmain.so"
+      ],
+      "symbols": [
+        "UnityMain",
+        "il2cpp_init",
+        "UnitySendMessage"
+      ]
+    },
+    "manifest_components": [
+      "com.unity3d.player.UnityPlayerActivity",
+      "unity.splash-mode",
+      "unity.build-id"
+    ],
+    "resilient_strings": [
+      "UnityPlayer",
+      "com.unity3d.player.UnityPlayer",
+      "UnitySendMessage",
+      "libunity.so",
+      "libil2cpp.so",
+      "unity.build-id",
+      "UnityPause",
+      "UnityResume",
+      "UnityWebRequest"
+    ]
+  },
+  {
+    "slug": "sqlcipher",
+    "name": "SQLCipher",
+    "category": "Database",
+    "package_prefixes": [
+      "Lnet/sqlcipher/",
+      "Lnet/zetetic/database/"
+    ],
+    "native_libs": {
+      "filenames": [
+        "libsqlcipher.so"
+      ],
+      "symbols": [
+        "sqlcipher_export",
+        "sqlite3_key",
+        "sqlite3_rekey",
+        "Java_net_sqlcipher"
+      ]
+    },
+    "manifest_components": [],
+    "resilient_strings": [
+      "libsqlcipher.so",
+      "PRAGMA cipher_version",
+      "PRAGMA cipher_page_size",
+      "PRAGMA kdf_iter",
+      "net.sqlcipher.database",
+      "net.zetetic.database.sqlcipher",
+      "SQLCipher",
+      "sqlite3_key",
+      "cipher_compatibility"
+    ]
+  },
+  {
+    "slug": "realm",
+    "name": "Realm",
+    "category": "Database",
+    "package_prefixes": [
+      "Lio/realm/"
+    ],
+    "native_libs": {
+      "filenames": [
+        "librealm-jni.so",
+        "librealmc.so"
+      ],
+      "symbols": [
+        "Java_io_realm_",
+        "realm_open"
+      ]
+    },
+    "manifest_components": [],
+    "resilient_strings": [
+      "librealm-jni.so",
+      "io.realm.DefaultRealmModule",
+      "RealmConfiguration",
+      "default.realm",
+      "RealmObjectProxy",
+      "io.realm.internal.OsSharedRealm",
+      "RealmResults",
+      "RealmSchema",
+      "REALM_JNI"
+    ]
+  },
+  {
+    "slug": "glide",
+    "name": "Glide",
+    "category": "Media/UI",
+    "package_prefixes": [
+      "Lcom/bumptech/glide/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "com.bumptech.glide.manager.SupportRequestManagerFragment"
+    ],
+    "resilient_strings": [
+      "com.bumptech.glide.Glide",
+      "com.bumptech.glide.integration.okhttp3",
+      "GlideExecutor",
+      "image_manager_disk_cache",
+      "Downsampler",
+      "LruBitmapPool",
+      "Failed to find GeneratedAppGlideModule",
+      "Glide:glide-source",
+      "GlideRequests",
+      "glide_custom_view_target_tag"
+    ]
+  },
+  {
+    "slug": "coil",
+    "name": "Coil",
+    "category": "Media/UI",
+    "package_prefixes": [
+      "Lcoil/",
+      "Lcoil3/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [],
+    "resilient_strings": [
+      "coil.ImageLoader",
+      "coil3.ImageLoader",
+      "coil_disk_cache",
+      "coil_memory_cache",
+      "coil.request.ImageRequest",
+      "coil3.request.ImageRequest",
+      "RealImageLoader",
+      "MemoryCacheService",
+      "coil.fetch.HttpUriFetcher",
+      "coil-kt"
+    ]
+  },
+  {
+    "slug": "onesignal",
+    "name": "OneSignal",
+    "category": "Push",
+    "package_prefixes": [
+      "Lcom/onesignal/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "com.onesignal.NotificationOpenedActivityHMS",
+      "com.onesignal.GcmBroadcastReceiver",
+      "com.onesignal.FCMBroadcastReceiver",
+      "com.onesignal.NotificationDismissReceiver",
+      "com.onesignal.BootUpReceiver",
+      "com.onesignal.UpgradeReceiver",
+      "com.onesignal.SyncJobService",
+      "com.onesignal.PermissionsActivity"
+    ],
+    "resilient_strings": [
+      "https://api.onesignal.com/",
+      "https://img.onesignal.com/",
+      "OneSignal-App-Id",
+      "onesignal_app_id",
+      "OSNotificationController",
+      "OneSignalSDK",
+      "com.onesignal.NotificationExtenderService",
+      "os_notification_id",
+      "OneSignalPrefs"
+    ]
+  },
+  {
+    "slug": "adjust",
+    "name": "Adjust",
+    "category": "Analytics",
+    "package_prefixes": [
+      "Lcom/adjust/sdk/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "com.adjust.sdk.AdjustReferrerReceiver"
+    ],
+    "resilient_strings": [
+      "https://app.adjust.com",
+      "https://app.adjust.net.in",
+      "https://analytics.adjust.com",
+      "com.adjust.sdk",
+      "AdjustIoPackageQueue",
+      "AdjustIoActivityState",
+      "AdjustAttribution",
+      "Client-SDK: android",
+      "adjust_token",
+      "InstallReferrerReadListener"
+    ]
+  },
+  {
+    "slug": "appsflyer",
+    "name": "AppsFlyer",
+    "category": "Analytics",
+    "package_prefixes": [
+      "Lcom/appsflyer/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "com.appsflyer.SingleInstallBroadcastReceiver",
+      "com.appsflyer.MultipleInstallBroadcastReceiver"
+    ],
+    "resilient_strings": [
+      "https://conversions.appsflyer.com",
+      "https://launches.appsflyer.com",
+      "https://events.appsflyer.com",
+      "https://gcdsdk.appsflyer.com",
+      "com.appsflyer.AppsFlyerLib",
+      "appsflyer-data",
+      "af_events_api",
+      "AppsFlyer_6.",
+      "AppsFlyer_5.",
+      "af_status"
+    ]
+  },
+  {
+    "slug": "mixpanel",
+    "name": "Mixpanel",
+    "category": "Analytics",
+    "package_prefixes": [
+      "Lcom/mixpanel/android/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "com.mixpanel.android.mpmetrics.MixpanelNotificationRouteActivity",
+      "com.mixpanel.android.mpmetrics.MixpanelPushNotificationDismissedReceiver"
+    ],
+    "resilient_strings": [
+      "https://api.mixpanel.com/track",
+      "https://api.mixpanel.com/engage",
+      "https://api-eu.mixpanel.com",
+      "com.mixpanel.android.mpmetrics",
+      "MixpanelAPI",
+      "mp_lib=android",
+      "$android_app_version",
+      "$distinct_id",
+      "MixpanelMessages"
+    ]
+  },
+  {
+    "slug": "facebook-sdk",
+    "name": "Meta / Facebook SDK",
+    "category": "Auth/Social",
+    "package_prefixes": [
+      "Lcom/facebook/FacebookSdk;",
+      "Lcom/facebook/appevents/",
+      "Lcom/facebook/login/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "com.facebook.FacebookActivity",
+      "com.facebook.CustomTabActivity",
+      "com.facebook.internal.FacebookInitProvider",
+      "com.facebook.sdk.ApplicationId",
+      "com.facebook.sdk.ClientToken"
+    ],
+    "resilient_strings": [
+      "https://graph.facebook.com",
+      "https://graph-video.facebook.com",
+      "com.facebook.sdk.ApplicationId",
+      "com.facebook.sdk.ClientToken",
+      "FBAndroidSDK",
+      "FacebookInitProvider",
+      "com.facebook.appevents",
+      "fb_mobile_activate_app",
+      "com.facebook.katana"
+    ]
+  },
+  {
+    "slug": "mapbox",
+    "name": "Mapbox",
+    "category": "Maps",
+    "package_prefixes": [
+      "Lcom/mapbox/mapboxsdk/",
+      "Lcom/mapbox/maps/"
+    ],
+    "native_libs": {
+      "filenames": [
+        "libmapbox-gl.so",
+        "libmapbox-maps.so",
+        "libmapbox-common.so"
+      ],
+      "symbols": [
+        "mbgl",
+        "mapbox_",
+        "Java_com_mapbox_"
+      ]
+    },
+    "manifest_components": [
+      "com.mapbox.android.telemetry.provider.MapboxTelemetryInitProvider",
+      "com.mapbox.android.telemetry.service.TelemetryService",
+      "com.mapbox.maps.loader.MapboxMapsInitializer"
+    ],
+    "resilient_strings": [
+      "https://api.mapbox.com",
+      "https://events.mapbox.com",
+      "mapbox://styles/",
+      "libmapbox-gl.so",
+      "MapboxTelemetryInitProvider",
+      "mapbox_access_token",
+      "Mbgl-MapView",
+      "Mapbox/Android",
+      "com.mapbox.mapboxsdk"
+    ]
+  },
+  {
+    "slug": "androidx-workmanager",
+    "name": "AndroidX WorkManager",
+    "category": "Background",
+    "package_prefixes": [
+      "Landroidx/work/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "androidx.work.impl.background.systemjob.SystemJobService",
+      "androidx.work.impl.background.systemalarm.SystemAlarmService",
+      "androidx.work.impl.foreground.SystemForegroundService",
+      "androidx.work.impl.background.systemalarm.ConstraintProxy",
+      "androidx.work.impl.diagnostics.DiagnosticsReceiver"
+    ],
+    "resilient_strings": [
+      "WM-WorkSpec",
+      "WM-SystemJobService",
+      "WM-WorkerWrapper",
+      "androidx.work.workdb",
+      "androidx.work.impl.WorkDatabase",
+      "WM-PackageManagerHelper"
+    ]
+  },
+  {
+    "slug": "androidx-room",
+    "name": "AndroidX Room",
+    "category": "Database",
+    "package_prefixes": [
+      "Landroidx/room/",
+      "Landroidx/room3/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "androidx.room.MultiInstanceInvalidationService",
+      "androidx.room3.MultiInstanceInvalidationService"
+    ],
+    "resilient_strings": [
+      "ROOM_MASTER_TABLE",
+      "CREATE TABLE IF NOT EXISTS room_master_table",
+      "Room cannot verify the data integrity",
+      "androidx.room.IMultiInstanceInvalidationService",
+      "room_table_modification_log"
+    ]
+  },
+  {
+    "slug": "media3-exoplayer",
+    "name": "Media3 / ExoPlayer",
+    "category": "Media/UI",
+    "package_prefixes": [
+      "Landroidx/media3/exoplayer/",
+      "Lcom/google/android/exoplayer2/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "androidx.media3.session.MediaSessionService",
+      "Media3PlaybackService"
+    ],
+    "resilient_strings": [
+      "ExoPlayerImpl",
+      "ExoPlayerLib/",
+      "androidx.media3.exoplayer",
+      "com.google.android.exoplayer2",
+      "ExoPlaybackException",
+      "DefaultTrackSelector"
+    ]
+  },
+  {
+    "slug": "acra",
+    "name": "ACRA Crash Reporting",
+    "category": "Crash Reporting",
+    "package_prefixes": [
+      "Lorg/acra/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [
+      "org.acra.sender.LegacySenderService",
+      "org.acra.sender.JobSenderService",
+      "org.acra.attachment.AcraContentProvider"
+    ],
+    "resilient_strings": [
+      "ACRA caught a ",
+      "org.acra.sender",
+      "acra.lastVersionNr",
+      "acra.legacyAlreadyConvertedToJson",
+      "org.acra.config"
+    ]
+  },
+  {
+    "slug": "conscrypt",
+    "name": "Conscrypt TLS",
+    "category": "Security",
+    "package_prefixes": [
+      "Lorg/conscrypt/"
+    ],
+    "native_libs": {
+      "filenames": [
+        "libconscrypt_jni.so"
+      ],
+      "symbols": [
+        "Java_org_conscrypt",
+        "conscrypt_"
+      ]
+    },
+    "manifest_components": [],
+    "resilient_strings": [
+      "libconscrypt_jni.so",
+      "org.conscrypt.OpenSSLProvider",
+      "conscrypt_jni",
+      "Conscrypt is not supported"
+    ]
+  },
+  {
+    "slug": "ktor-client",
+    "name": "Ktor Client",
+    "category": "Networking",
+    "package_prefixes": [
+      "Lio/ktor/client/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [],
+    "resilient_strings": [
+      "io.ktor.client",
+      "HttpRequestPipeline",
+      "HttpResponsePipeline",
+      "ktor-client-android",
+      "io.ktor.client.plugins",
+      "ClientRequestException"
+    ]
+  },
+  {
+    "slug": "kotlinx-serialization",
+    "name": "kotlinx.serialization",
+    "category": "Serialization",
+    "package_prefixes": [
+      "Lkotlinx/serialization/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [],
+    "resilient_strings": [
+      "kotlinx.serialization.json",
+      "kotlinx.serialization.MissingFieldException",
+      "JsonDecodingException",
+      "JsonEncodingException",
+      "kotlinx.serialization.Polymorphic",
+      "kotlinx.serialization.descriptors"
+    ]
+  },
+  {
+    "slug": "gson",
+    "name": "Google Gson",
+    "category": "Serialization",
+    "package_prefixes": [
+      "Lcom/google/gson/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [],
+    "resilient_strings": [
+      "com.google.gson.Gson",
+      "JsonSyntaxException",
+      "com.google.gson.internal",
+      "GSON cannot serialize",
+      "GSON cannot handle"
+    ]
+  },
+  {
+    "slug": "rxjava",
+    "name": "RxJava",
+    "category": "Concurrency",
+    "package_prefixes": [
+      "Lio/reactivex/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [],
+    "resilient_strings": [
+      "io.reactivex.rxjava3",
+      "io.reactivex.rxjava2",
+      "OnErrorNotImplementedException",
+      "UndeliverableException",
+      "RxCachedThreadScheduler",
+      "RxComputationThreadPool"
+    ]
+  },
+  {
+    "slug": "dagger-hilt",
+    "name": "Dagger / Hilt",
+    "category": "DI",
+    "package_prefixes": [
+      "Ldagger/hilt/",
+      "Ldagger/internal/"
+    ],
+    "native_libs": {
+      "filenames": [],
+      "symbols": []
+    },
+    "manifest_components": [],
+    "resilient_strings": [
+      "dagger.hilt.android",
+      "GeneratedComponentManager",
+      "dagger.internal.Preconditions",
+      "Cannot return null from a non-@Nullable @Provides method",
+      "dagger.hilt.internal"
+    ]
+  }
+]
